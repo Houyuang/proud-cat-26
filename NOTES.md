@@ -45,3 +45,7 @@ Gate：/output/entry.png 为完整 PNG 或 JPEG，≤1 MiB（1,048,576 B），�
 entry.jpg：JPEG，1024×1024，249,330 bytes（≤1,048,576），file 实测 JFIF baseline。
 真跑：干净目录 /tmp/proudcat-test，node main.ts ×2（MAKEFUN_OUTPUT_DIR 分别 out1/out2），exit 0/0，stdout 一行，out/entry.png 与 entry.jpg md5 同为 f852b5f98007e321d1ccfc9bd6123580，cmp 逐字节一致。
 README：三活徽章按 req readme_template（owner/repo 暂填 Houyuang/proud-cat-crime-scene-26，建仓时协调员核对），底部固定行已加；entry 图内无关注句无文字。
+
+## Rework 2026-12-25 (Sweep26 audit defects fixed)
+Old entry (md5 f852b5f98007e321d1ccfc9bd6123580, judges 22/22/21.5, prob median 4.5%): top whitespace, plant cropped at right edge, AI-stock feel.
+New entry: tighter crop (ears near top edge, cat ~70% frame height, face ~35% width), pot+plant fully inside frame with margin, dark warm-brown blurred background, candid worn floorboards, leaf stuck on head + soil paw-print trail + soil-dusted paw as conviction details, half-lidded green eyes with catchlights, chin up. Anatomy: 2 eyes/2 ears/2 front paws visible, hind paw+tail tucked left, no extra limbs, no text/watermark. 300px thumb read: smug face, leaf, overturned pot, uprooted plant, soil paw all legible.
